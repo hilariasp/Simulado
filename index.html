@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Simulados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="menu-container" id="menu-container">
+        <h1>Escolha seu Simulado</h1>
+        <p>Selecione a categoria e a prova que deseja realizar:</p>
+        <div id="lista-provas" class="lista-provas">
+            Carregando provas disponíveis...
+        </div>
+    </div>
+
+    <div class="quiz-container hidden" id="quiz-container">
+        <div class="header">
+            <div>
+                <button class="btn-voltar" onclick="voltarAoMenu()">← Voltar ao Menu</button>
+                <h2 id="titulo-prova" style="margin-top: 10px;">Nome da Prova</h2>
+            </div>
+            <div class="question-nav">
+                <label for="jumpTo">Questão: </label>
+                <select id="jumpTo" onchange="irParaQuestao(this.value)"></select>
+            </div>
+        </div>
+
+        <div id="quiz-content">
+            <h3 id="q-number">Carregando...</h3>
+            <div class="question-text" id="question-text"></div>
+            <ul class="options-list" id="options-list"></ul>
+
+            <button class="btn" id="submit-btn" onclick="verificarResposta()">Verificar Resposta</button>
+
+            <div id="feedback-container" class="feedback-container">
+                <h3 class="feedback-title" id="feedback-title"></h3>
+                <div class="explanation" id="explanation-text"></div>
+            </div>
+            
+            <div class="navigation-buttons">
+                <button class="btn-nav" id="btn-prev" onclick="questaoAnterior()">Anterior</button>
+                <button class="btn-nav" id="btn-next" onclick="proximaQuestao()">Próxima</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+/* Estilos da Tela Inicial (Menu) */
+.menu-container {
+    background-color: rgb(255, 255, 255);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    max-width: 800px;
+    width: 100%;
+    padding: 40px;
+    text-align: center;
+}
+
+.menu-container h1 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.lista-provas {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card-prova {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: left;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-prova:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-color: var(--primary-color);
+}
+
+.info-prova h3 { margin: 0 0 5px 0; color: #333; }
+.info-prova span { font-size: 0.85em; color: rgb(0, 0, 0); background: var(--primary-color); padding: 4px 8px; border-radius: 4px; }
+
+.btn-iniciar {
+    background-color: var(--primary-color);
+    color: rgb(45, 248, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-voltar {
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 0.9em;
+    padding: 0;
+    text-decoration: underline;
+}
+.btn-voltar:hover { color: var(--primary-color); }
+
+.hidden { display: none !important; }
